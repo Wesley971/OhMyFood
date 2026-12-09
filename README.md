@@ -2,7 +2,7 @@
 
 Site de réservation de menus dans des restaurants gastronomiques, pensé d'abord pour le mobile. Projet de la formation OpenClassrooms.
 
-**[Voir le site en ligne](https://wesley971.github.io/OhMyfood/)**
+**[Voir le site en ligne](https://wesley971.github.io/OhMyFood/)**
 
 | Accueil | Menu d'un restaurant |
 | --- | --- |
